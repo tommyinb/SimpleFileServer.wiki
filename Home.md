@@ -4,25 +4,8 @@ It is designed to let web clients use GET/POST/DELETE requests to manage files.
 * [GET] http://localhost:8892/example2.txt
 * [DELETE] http://localhost:8892/example3.jpg
 
-
-
-
 ## Simple Structure
 [[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/PreviewImages/form.png]]
-
-
-
-
-## Simple Customization
-    Responses = new List<IServerResponse>();
-    Responses.Add(new DeleteFileResponse(directory));
-    Responses.Add(new GetFileResponse(directory));
-    Responses.Add(new PostFileResponse(directory));
-    Responses.Add(new IndexResponse(directory));
-    Responses.Add(new DirectoryResponse(directory));
-    Responses.Add(new BadRequestResponse());
-Just add your own code to the collection.
-
 
 ## Simple Usage
 A web server gives much more possibility than a FTP server offers.
@@ -65,12 +48,19 @@ A web server gives much more possibility than a FTP server offers.
 2. Add files into "folder1" folder, eg. add a "example.txt".
 2. Browser "http://localhost:8888/example.txt" to check the new directory.
 
-
-
-
 ## Simple Idea
 Simple is the key. Its core bases on only 4 short blog posts - less than 50 lines.
 * http://bookmi.blogspot.hk/2015/01/cweb-server.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-4.html
+
+## Simple Customization
+    Responses = new List<IServerResponse>();
+    Responses.Add(new DeleteFileResponse(directory));
+    Responses.Add(new GetFileResponse(directory));
+    Responses.Add(new PostFileResponse(directory));
+    Responses.Add(new IndexResponse(directory));
+    Responses.Add(new DirectoryResponse(directory));
+    Responses.Add(new BadRequestResponse());
+Just add your own code to the collection.
