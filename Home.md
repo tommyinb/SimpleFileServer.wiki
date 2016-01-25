@@ -62,7 +62,6 @@ Just add your own code to the collection.
     public interface IServerResponse
     {
         bool IsValid(HttpListenerRequest request);
-
         Task Response(HttpListenerContext context);
     }
 
