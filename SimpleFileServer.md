@@ -12,6 +12,7 @@ It is designed to let web clients use GET/POST/DELETE requests to manage files.
 
 ## Simple Customization
 It allows easy customization to response differently.
+
     Responses = new List<IServerResponse>();
     Responses.Add(new DeleteFileResponse(directory));
     Responses.Add(new GetFileResponse(directory));
