@@ -21,7 +21,7 @@ It is designed to let web clients use GET/POST/DELETE requests to manage files.
     Responses.Add(new IndexResponse(directory));
     Responses.Add(new DirectoryResponse(directory));
     Responses.Add(new BadRequestResponse());
-
+Just add your own code to the collection.
 
 
 ## Simple Usage
