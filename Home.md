@@ -48,13 +48,6 @@ A web server gives much more possibility than a FTP server offers.
 2. Add files into "folder1" folder, eg. add a "example.txt".
 2. Browser "http://localhost:8888/example.txt" to check the new directory.
 
-## Simple Idea
-Simple is the key. Its core bases on only 4 short blog posts - less than 50 lines.
-* http://bookmi.blogspot.hk/2015/01/cweb-server.html
-* http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
-* http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
-* http://bookmi.blogspot.hk/2015/01/c-web-server-part-4.html
-
 ## Simple Customization
     Responses = new List<IServerResponse>();
     Responses.Add(new DeleteFileResponse(directory));
@@ -63,4 +56,19 @@ Simple is the key. Its core bases on only 4 short blog posts - less than 50 line
     Responses.Add(new IndexResponse(directory));
     Responses.Add(new DirectoryResponse(directory));
     Responses.Add(new BadRequestResponse());
+
 Just add your own code to the collection.
+
+    public interface IServerResponse
+    {
+        bool IsValid(HttpListenerRequest request);
+
+        Task Response(HttpListenerContext context);
+    }
+
+## Simple Idea
+Simple is the key. Its core bases on only 4 short blog posts - less than 50 lines.
+* http://bookmi.blogspot.hk/2015/01/cweb-server.html
+* http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
+* http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
+* http://bookmi.blogspot.hk/2015/01/c-web-server-part-4.html
