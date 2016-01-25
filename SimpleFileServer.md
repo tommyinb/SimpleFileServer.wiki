@@ -1,8 +1,8 @@
 # SimpleFileServer is a simple web server.
 It is designed to let web clients use GET/POST/DELETE requests to manage files.
-* [POST] http://localhost/example1.png
-* [GET] http://localhost/example2.txt
-* [DELETE] http://localhost/example3.jpg
+* [POST] http://localhost:8892/example1.png
+* [GET] http://localhost:8892/example2.txt
+* [DELETE] http://localhost:8892/example3.jpg
 
 
 
@@ -34,19 +34,33 @@ A web server gives much more possibility than a FTP server offers.
 ### GET a file
 1. Put a file in the program directory, eg. put "example.txt".
 2. Open any browser.
-3. Goto "http://localhost/example.txt".
+3. Goto "http://localhost:8892/example.txt".
 4. You get your file.
 
 ### POST a file
 1. Open any HTTP tools, eg. Postman.
-2. Upload your file to url, eg. "http://localhost/example.txt".
+2. Upload your file to url, eg. "http://localhost:8892/example.txt".
 3. Check your file and it will be in the program directory.
 4. Design your own upload form.
 
 ### DELETE a file
 1. Open any HTTP tools, eg. Postman.
-2. Send a DELETE action to url, eg. "http://localhost/example.txt".
+2. Send a DELETE action to url, eg. "http://localhost:8892/example.txt".
 3. File is deleted.
 4. You can also delete through any  browser.
-5. Browse file url with "?delete" parameter, eg. "http://localhost/example2.txt?delete".
+5. Browse file url with "?delete" parameter, eg. "http://localhost:8892/example2.txt?delete".
 6. File is deleted.
+
+### List a folder
+1. Just browse folder url, eg. "http://localhost:8892/folder1".
+2. Files are listed.
+3. Adding "?folders" or "?both" parameter lists sub-folders as well.
+
+### Use server port
+1. Start program with parameter, eg. "SimpleFileServer.exe 8888".
+2. Browser "http://localhost:8888" to check the new port.
+
+### Use different file directory
+1. Start program with second parameter as directory, eg. "SimpleFileServer.exe 8888 folder1".
+2. Add files into "folder1" folder, eg. add a "example.txt".
+2. Browser "http://localhost:8888/example.txt" to check the new directory.
