@@ -56,11 +56,11 @@ A web server gives much more possibility than a FTP server offers.
 2. Files are listed.
 3. Adding "?folders" or "?both" parameter lists sub-folders as well.
 
-### Use server port
+### Change server port
 1. Start program with parameter, eg. "SimpleFileServer.exe 8888".
 2. Browser "http://localhost:8888" to check the new port.
 
-### Use different file directory
+### Change different file directory
 1. Start program with second parameter as directory, eg. "SimpleFileServer.exe 8888 folder1".
 2. Add files into "folder1" folder, eg. add a "example.txt".
 2. Browser "http://localhost:8888/example.txt" to check the new directory.
