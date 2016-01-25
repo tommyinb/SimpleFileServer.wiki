@@ -69,7 +69,7 @@ A web server gives much more possibility than a FTP server offers.
 
 
 ## Simple Idea
-Simple is always the best. Its only bases on 4 short blog posts - not longer than 3 pages.
+Simple is always the best. Its only bases on 4 short blog posts - not longer than 50 lines.
 * http://bookmi.blogspot.hk/2015/01/cweb-server.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
