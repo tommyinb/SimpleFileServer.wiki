@@ -5,14 +5,13 @@ It is designed to let web clients use GET/POST/DELETE requests to manage files.
 * [DELETE] http://localhost/example3.jpg
 
 
+
 ## Simple Structure
 [[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/PreviewImages/form.png]]
 
 
 
 ## Simple Customization
-It allows easy customization to response differently.
-
     Responses = new List<IServerResponse>();
     Responses.Add(new DeleteFileResponse(directory));
     Responses.Add(new GetFileResponse(directory));
