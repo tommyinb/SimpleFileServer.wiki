@@ -67,6 +67,7 @@ Just add your own code to the collection.
 
 ## Simple Idea
 Simple is the key. Its core bases on only 4 short blog posts - less than 50 lines.
+
 Anyone can read it within 10 minutes.
 * http://bookmi.blogspot.hk/2015/01/cweb-server.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
