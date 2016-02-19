@@ -1,5 +1,5 @@
 # SimpleFileServer is a simple web server.
-It is designed to let web clients use GET/POST/DELETE requests to manage files.
+It is designed to let web clients use GET/POST/DELETE requests to manage files. eg.
 * [POST] http://localhost:8892/example1.png
 * [GET] http://localhost:8892/example2.txt
 * [DELETE] http://localhost:8892/example3.jpg
