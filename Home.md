@@ -71,3 +71,4 @@ Simple is the key. Its core bases on only 4 short blog posts - less than 50 line
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-4.html
+Anyone can read it within 10 minutes.
