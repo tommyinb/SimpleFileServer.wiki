@@ -1,14 +1,14 @@
-# SimpleFileServer is a simple web server.
-It is designed to let web clients use GET/POST/DELETE requests to manage files. eg.
+# SimpleFileServer is a Simple Web Server.
+[[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/preview.png]]
+* One Single Executable: [SimpleFileServer.exe](https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/SimpleFileServer.exe)
+* Size: 1.1MB
+* Framework: .NET 4.5
+
+## Simple Usage
+It is designed to let web clients use GET/POST/DELETE requests to access files. eg.
 * [POST] http://localhost:8892/example1.png
 * [GET] http://localhost:8892/example2.txt
 * [DELETE] http://localhost:8892/example3.jpg
-
-## Simple Structure
-[[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/preview.png]]
-
-## Simple Usage
-A web server gives much more possibility than a FTP server offers.
 
 ### Turn on server
 1. Double click "SimpleFileServer.exe".
@@ -68,8 +68,14 @@ Just add your own code to the collection.
 ## Simple Idea
 Simple is the key. Its core bases on only 4 short blog posts - less than 50 lines.
 
-Anyone can read it within 10 minutes.
+Anyone can read it within 5 minutes.
 * http://bookmi.blogspot.hk/2015/01/cweb-server.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-2.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-3.html
 * http://bookmi.blogspot.hk/2015/01/c-web-server-part-4.html
+
+## Download
+* One Single Executable: [SimpleFileServer.exe](https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/SimpleFileServer.exe)
+* Size: 1.1MB
+* Framework: .NET 4.5
+* Release Date: 2016/04/18
