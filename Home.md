@@ -5,7 +5,7 @@ It is designed to let web clients use GET/POST/DELETE requests to manage files. 
 * [DELETE] http://localhost:8892/example3.jpg
 
 ## Simple Structure
-[[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/PreviewImages/form.png]]
+[[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/preview.png]]
 
 ## Simple Usage
 A web server gives much more possibility than a FTP server offers.
