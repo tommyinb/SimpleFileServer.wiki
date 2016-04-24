@@ -11,7 +11,7 @@ It is designed to let web clients use GET/POST/DELETE requests to access files. 
 * [DELETE] http://localhost:8892/example3.jpg
 
 ### Turn on server
-1. Double click "SimpleFileServer.exe".
+1. Double click "[SimpleFileServer.exe](https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/SimpleFileServer.exe)".
 2. Done.
 
 ### GET a file
