@@ -1,5 +1,5 @@
 # SimpleFileServer is a Simple Web Server.
-[[https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/preview.png]]
+![preview](https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/preview.png)
 * One Single Executable: [SimpleFileServer.exe](https://raw.githubusercontent.com/tommyinb/SimpleFileServer/master/SimpleFileServer/bin/SimpleFileServer.exe)
 * Size: 1.1MB
 * Framework: .NET 4.5
